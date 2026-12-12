@@ -1,0 +1,26 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+tempCodeRunnerFile.py
+
+# Large raw data (document download instructions in README.md)
+Dataset/
+Mel_spectogram/
+
+# Generated artifacts & temporary outputs
+*.log
+*.tmp
+checkpoints/*.pt
+!checkpoints/.gitkeep
